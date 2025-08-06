@@ -1,6 +1,6 @@
 [build]
   base = "react-proj"
-  publish = "react-proj/dist"
+  publish = "dist"
   command = "npm ci && npm run build"
 
 [[redirects]]
