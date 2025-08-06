@@ -19,6 +19,13 @@ export default function ProfessionHist() {
         sendProfessionData(updated);
     }
 
+    function handleDelete(idx) {
+        if (professionHistory.length > 1) {
+            const updated = professionHistory.filter((_, i) => i !== idx);
+            sendProfessionData(updated);
+        }
+    }
+
     return (
         <div id="professionHistory" className="info-section">
             <div className="section-header">
@@ -37,6 +44,11 @@ export default function ProfessionHist() {
                     <CustomInput id="startDate" value={form.startDate} onChange={(e, id) => handleChange(e, id, idx)} />
                     <label htmlFor={`endDate-${idx}`}>End Date</label>
                     <CustomInput id="endDate" value={form.endDate} onChange={(e, id) => handleChange(e, id, idx)} />
+                    {professionHistory.length > 1 && (
+                        <button type="button" onClick={() => handleDelete(idx)} className="delete-btn">
+                            Delete
+                        </button>
+                    )}
                 </div>
             ))}
             <button type="button" onClick={handleAdd}>Add</button>

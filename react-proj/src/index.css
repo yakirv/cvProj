@@ -48,10 +48,9 @@
   margin-top: 0.5em;
   margin-bottom: 0.5em;
   align-self: flex-end;
-  background: #506abe;
+  background: transparent;
   color: #fff;
   border: none;
-  box-shadow: 0 1px 4px #bfc8d6;
   transition: background 0.2s;
 }
 
